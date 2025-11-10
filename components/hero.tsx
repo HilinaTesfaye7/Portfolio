@@ -38,17 +38,14 @@ export default function Hero() {
             animate={{ y: [0, -10, 0] }}
             transition={{ duration: 4, repeat: Number.POSITIVE_INFINITY }}
           >
-         <div
-  className="w-full h-full rounded-full overflow-hidden flex items-center justify-center"
-  style={{
-    background: "linear-gradient(135deg, #1a3a3a 0%, #2d1b4d 100%)",
-  }}
->
-  <img
-    src="/apple-icon.png" alt="Profile" className="w-full h-full object-cover"
-  />
-</div>
-
+            <div
+              className="w-full h-full rounded-full bg-black flex items-center justify-center text-6xl font-bold neon-glow"
+              style={{
+                background: "linear-gradient(135deg, #1a3a3a 0%, #2d1b4d 100%)",
+              }}
+            >
+              HT
+            </div>
           </motion.div>
         </motion.div>
 
